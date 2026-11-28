@@ -1,0 +1,114 @@
+{
+ "darwin": {
+  "dwellings_2021": 58605,
+  "people_2021": 139846,
+  "mesh_blocks": 1904,
+  "addresses": 74917
+ },
+ "surge_100": {
+  "homes": 895,
+  "people": 1783,
+  "addresses": 1139,
+  "land_km2": 357.1,
+  "share_pct": 1.5
+ },
+ "surge_1000": {
+  "homes": 2052,
+  "people": 4351,
+  "addresses": 2619,
+  "land_km2": 407.9,
+  "share_pct": 3.5
+ },
+ "suburbs_top": [
+  {
+   "code": "70059",
+   "name": "Coconut Grove",
+   "homes": 1466,
+   "surge_100": 306,
+   "surge_1000": 470,
+   "share_100": 20.9,
+   "share_1000": 32.1
+  },
+  {
+   "code": "70210",
+   "name": "Nightcliff",
+   "homes": 1815,
+   "surge_100": 208,
+   "surge_1000": 419,
+   "share_100": 11.5,
+   "share_1000": 23.1
+  },
+  {
+   "code": "70245",
+   "name": "Stuart Park",
+   "homes": 1996,
+   "surge_100": 95,
+   "surge_1000": 354,
+   "share_100": 4.8,
+   "share_1000": 17.7
+  },
+  {
+   "code": "70231",
+   "name": "Rapid Creek",
+   "homes": 1529,
+   "surge_100": 44,
+   "surge_1000": 179,
+   "share_100": 2.9,
+   "share_1000": 11.7
+  },
+  {
+   "code": "70073",
+   "name": "Darwin City",
+   "homes": 4238,
+   "surge_100": 95,
+   "surge_1000": 129,
+   "share_100": 2.2,
+   "share_1000": 3.0
+  },
+  {
+   "code": "70167",
+   "name": "Ludmilla",
+   "homes": 660,
+   "surge_100": 27,
+   "surge_1000": 116,
+   "share_100": 4.1,
+   "share_1000": 17.6
+  },
+  {
+   "code": "70097",
+   "name": "Fannie Bay",
+   "homes": 1308,
+   "surge_100": 64,
+   "surge_1000": 116,
+   "share_100": 4.9,
+   "share_1000": 8.9
+  },
+  {
+   "code": "70187",
+   "name": "Millner",
+   "homes": 1136,
+   "surge_100": 25,
+   "surge_1000": 113,
+   "share_100": 2.2,
+   "share_1000": 9.9
+  }
+ ],
+ "by_lga_100": {
+  "Darwin": 789.0,
+  "Darwin Waterfront Precinct": 92.0,
+  "Litchfield": 12.0,
+  "Palmerston": 2.0,
+  "Unincorporated NT": 0.0
+ },
+ "by_lga_1000": {
+  "Darwin": 1885.0,
+  "Darwin Waterfront Precinct": 122.0,
+  "Litchfield": 31.0,
+  "Palmerston": 12.0,
+  "Unincorporated NT": 2.0
+ },
+ "suburbs_with_any_100": 18,
+ "two_suburbs_100": 514,
+ "scenario": "2100 climate: mean sea level +0.80 m on the nominal 1990 level, and more intense cyclones, from the NT Government High Resolution Storm Tide and Climate Change Impacts Study (SEA 2010), mapped by GHD in 2013 on a 5 m DEM",
+ "two_suburbs_100_pct": 57
+}
